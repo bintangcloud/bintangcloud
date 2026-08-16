@@ -1,8 +1,8 @@
 # Hi, I'm Bintang 👋
 
-### Computer Science Student | Backend Developer | Data Analyst
+### Information Technology Student | Backend Developer | Data Analyst
 
-I'm an Computer Science student who enjoys building things with code,
+I'm an Information Technology student who enjoys building things with code,
 analyzing data, and exploring how technology can solve real-world problems.
 
 Currently learning and building projects in Backend Development,
@@ -10,14 +10,6 @@ Data Analytics, and Frontend Development.
 
 ---
 
-## 🧠 What I'm Learning
-
-💻 Backend Development  
-📊 Data Analytics  
-🌐 Frontend Development  
-🗄️ Database & API Development  
-
----
 
 ## 🛠️ Tech Stack
 
@@ -83,10 +75,14 @@ Keep learning, keep building, and turn what I learn into real projects.
 
 ---
 
+
 ## 📫 Find Me
 
 <p>
   <a href="https://github.com/bintangcloud">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://instagram.com/bintangprmts">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
 </p>
