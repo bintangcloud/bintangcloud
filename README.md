@@ -2,7 +2,7 @@
 
 ### Computer Science Student | Backend Developer | Data Analyst
 
-I'm an Computer Science student who enjoys building things with code,
+I'm a Computer Science student who enjoys building things with code,
 analyzing data, and exploring how technology can solve real-world problems.
 
 Currently learning and building projects in Backend Development,
