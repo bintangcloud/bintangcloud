@@ -1,15 +1,14 @@
 # Hi, I'm Bintang 👋
 
-### Information Technology Student | Backend Developer | Data Analyst
+### Computer Science Student | Backend Developer | Data Analyst
 
-I'm an Information Technology student who enjoys building things with code,
+I'm an Computer Science student who enjoys building things with code,
 analyzing data, and exploring how technology can solve real-world problems.
 
 Currently learning and building projects in Backend Development,
 Data Analytics, and Frontend Development.
 
 ---
-
 
 ## 🛠️ Tech Stack
 
@@ -23,40 +22,17 @@ Data Analytics, and Frontend Development.
   <img src="https://skillicons.dev/icons?i=gin,postgresql,mysql" />
 </p>
 
+### Data Analytics
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
+</p>
+
 ### Tools
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma" />
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 📝 Todo API
-Backend REST API built with Go, Gin, GORM, PostgreSQL and JWT Authentication.
-
-**Tech:** Go • Gin • GORM • PostgreSQL • JWT
-
----
-
-### 📊 E-Commerce Business Performance & Customer Experience Analytics
-
-Data analysis project exploring business performance,
-customer behavior, payment methods, and sales patterns.
-
-**Tech:** Python • Pandas • Matplotlib • SQL
-
----
-
-## 📚 Currently Learning
-
-- Backend Architecture
-- REST API
-- Authentication & Authorization
-- Data Analysis
-- Data Visualization
-- HTML & CSS
-- JavaScript
 
 ---
 
@@ -66,12 +42,6 @@ customer behavior, payment methods, and sales patterns.
   <img src="https://github-readme-stats.vercel.app/api?username=bintangcloud&show_icons=true&theme=dark" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=bintangcloud&theme=dark" />
 </p>
-
----
-
-## 🌱 My Goal
-
-Keep learning, keep building, and turn what I learn into real projects.
 
 ---
 
