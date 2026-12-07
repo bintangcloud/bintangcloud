@@ -72,7 +72,6 @@ I'm **Ni Putu Bintang Permatasari**, an undergraduate **Computer Science** stude
   <br />
   <img height="165" src="https://streak-stats.demolab.com/?user=bintangcloud&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
----
 
 <div align="center">
   <i>"Building meaningful web products with clean code and purpose."</i> ✨
