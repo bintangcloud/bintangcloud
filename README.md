@@ -67,10 +67,9 @@ I'm **Ni Putu Bintang Permatasari**, an undergraduate **Computer Science** stude
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bintangcloud&show_icons=true&theme=tokyonight&hide_border=true" alt="Bintang's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bintangcloud&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=bintangcloud&show_icons=true&theme=tokyonight&hide_border=true" alt="Bintang's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bintangcloud&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
-
 ---
 
 <div align="center">
